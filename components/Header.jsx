@@ -18,10 +18,10 @@ const Header = () => {
 
   const navItems = [
     { name: "Home", id_location: "#home" },
-    { name: "About", id_location: "#about" },
-    { name: "Services", id_location: "#services" },
-    { name: "Our Work", id_location: "#our-work" },
-    { name: "Plans", id_location: "#pricing" },
+    { name: "Recipe", id_location: "#about" },
+    { name: "Meal Plan", id_location: "#services" },
+    { name: "Nutrition Tracker", id_location: "#our-work" },
+    { name: "How It Works", id_location: "#pricing" },
   ];
 
   const handleChange = (e) => {
@@ -76,16 +76,11 @@ const Header = () => {
     };
   }, [isMobileMenuOpen]);
 
-  const handleClientClick = (e) => {
-    e.preventDefault();
-    setIsClientOverlayVisible(true);
-  };
-
   return (
     <>
       <div
         id="home"
-        className="h-screen bg-[url('/img/hero.gif')] bg-cover flex flex-col justify-center items-center bg-center bg-fixed relative"
+        className="h-screen bg-[url('/img/YummyAI-Designed-BG2-HighDim.png')] bg-cover flex flex-col justify-center items-center bg-center bg-fixed relative"
       >
         <header
           className={`animate-navbar fixed top-2 z-50 py-5 rounded-full px-3 sm:px-10 md:px-5 flex justify-between text-[14px] items-center text-white transition-all ${isSticky
@@ -96,11 +91,11 @@ const Header = () => {
           {/* Logo */}
           <Link href="/">
             <Image
-              src="/img/EV-WebsiteLogo-removebg-preview.png"
-              alt="Elite Verse Agency Header Logo"
+              src="/img/yummyAI-navLogo-bgRemoved.png"
+              alt="YummyAI Logo"
               width={150}
               height={50}
-              className="h-[60px] max-h-[40px] md:max-h-[60px] w-auto"
+              className="h-[80px] max-h-[40px] md:max-h-[60px] w-auto"
             />
           </Link>
 
@@ -114,32 +109,24 @@ const Header = () => {
               >
                 <Link
                   href={item.id_location}
-                  className={`relative text-gray-300 scroll-smooth transition-colors duration-300 ${active === item.name ? "text-white" : ""
+                  className={`relative text-[var(--color-lightyellow)] scroll-smooth transition-colors duration-300 ${active === item.name ? "text-white" : ""
                     }`}
                 >
                   {item.name}
                 </Link>
                 <span
-                  className={`absolute left-0 bottom-[-6px] h-[2px] bg-blue-500 transition-all duration-300 ${active === item.name ? "w-[90%] left-[5%]" : "w-0"
+                  className={`absolute left-0 bottom-[-6px] h-[2px] bg-[var(--color-lightyellow)] transition-all duration-300 ${active === item.name ? "w-[90%] left-[5%]" : "w-0"
                     } group-hover:w-[90%] group-hover:left-[5%]`}
                 ></span>
               </div>
             ))}
           </nav>
 
-          {/* CTA Button (Desktop) */}
-          <div className="hidden lg:flex items-center gap-2 bg-[#2e5799] px-4 py-3 rounded-full cursor-pointer hover:bg-lightyellow group transition-all">
-            <button
-
-              className="font-bold"
-              onClick={handleClientClick}
-            >
-              Become a client
-            </button>
-            <FaHandshake
-              size={20}
-              className="text-[#fbb02e] group-hover:text-black transition-colors"
-            />
+          {/* CTA Button (Desktop) - Link to Auth */}
+          <div className="hidden lg:flex items-center gap-2 bg-[var(--color-lightyellow)] px-8 py-3 rounded-full cursor-pointer hover:bg-lightyellow group transition-all">
+            <Link href="/auth" className="font-bold text-gray-800 text-md">
+              Get Started
+            </Link>
           </div>
 
           {/* Mobile Menu Button (visible on medium and below) */}
@@ -152,14 +139,14 @@ const Header = () => {
           </button>
         </header>
 
-        {/* Mobile Menu Overlay (now using lg:hidden to display on medium) */}
+        {/* Mobile Menu Overlay */}
         <div
           className={`fixed inset-0 bg-black bg-opacity-50 z-40 lg:hidden transition-opacity duration-300 ${isMobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
             }`}
           onClick={() => setIsMobileMenuOpen(false)}
         />
 
-        {/* Mobile Menu Sidebar (now using lg:hidden to display on medium) */}
+        {/* Mobile Menu Sidebar */}
         <div
           className={`fixed top-0 right-0 w-full p-5 h-[95%] mt-5 rounded-2xl bg-bgblue z-50 flex flex-col items-center pt-10 lg:hidden transition-transform duration-300 ease-in-out ${isMobileMenuOpen ? "translate-x-0" : "translate-x-full"
             }`}
@@ -176,8 +163,8 @@ const Header = () => {
           {/* Mobile Logo */}
           <div className="flex items-center justify-center mt-10 mb-8">
             <Image
-              src="/img/ELITE_VERSE.png"
-              alt="Elite Verse Logo"
+              src="/img/yummyAI-navLogo-bgRemoved.png"
+              alt="YummyAI Logo"
               height={150}
               width={150}
               className="w-auto h-auto"
@@ -204,11 +191,10 @@ const Header = () => {
           {/* CTA Button (Mobile) */}
           <div className="mt-8">
             <button
-
               className="text-white font-bold px-6 py-3 bg-[#2e5799] rounded-full hover:bg-blue-600 transition-colors"
-              onClick={handleClientClick}
+              onClick={() => setIsClientOverlayVisible(true)}
             >
-              Become a Client
+              Try Demo
             </button>
           </div>
         </div>
@@ -229,7 +215,6 @@ const Header = () => {
         >
           <FaTimes />
         </button>
-
 
         <div className="flex h-screen flex-col w-full justify-center items-center p-3">
           <div className="flex flex-col items-center justify-center">
@@ -274,16 +259,7 @@ const Header = () => {
               onChange={handleChange}
             />
           </form>
-          <div className="flex justify-between md:gap-56 gap-3 sm:p-0 p-3 md:flex-row flex-col items-center mt-5">
-            <Link href="mailto:info@elite-verse.com" legacyBehavior>
-              <a className="text-white/25 text-[18px] cursor-pointer hover:text-white transition-all">
-                info@elite-verse.com
-              </a>
-            </Link>
-            <button className="py-2 px-4 rounded-full bg-mainblue text-white font-bold" onClick={handleSubmit}>
-              Let's make it happen
-            </button>
-          </div>
+          
         </div>
       </div>
     </>

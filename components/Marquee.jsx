@@ -3,7 +3,7 @@ const Marquee = () => {
     <div className="w-full overflow-hidden whitespace-nowrap bg-mainblue font-bungeeShade py-2">
       <div className="animate-marquee inline-block">
         {Array(10)
-          .fill("Where Elite Ideas Meet Exceptional Designs.")
+          .fill("Where Smart Cooking Meets Effortless Living.")
           .map((text, index) => (
             <span
               key={index}

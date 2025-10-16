@@ -18,15 +18,14 @@ const About = () => {
   const [modalOpen, setModalOpen] = useState(false);
 
   const about = [
-    { value: "Lightning-Fast Web Performance" },
-    { value: "Cutting-Edge SEO Solutions" },
-    { value: "Competitive Pricing Packages" },
-    { value: "Masterful UI/UX Design" },
-    { value: "Uncompromising Security Standards" },
-    { value: "Extensive Revisions & Testing" },
-    { value: "Experience Strategy" },
-    { value: "Design Systems + Style Guides" },
-    { value: "CMS Implementation" },
+    { value: "🧠 Understands your dietary needs and cooking style" },
+    { value: "🥦 Suggests recipes based on what’s in your fridge" },
+    { value: "🕒 Gives you quick meals or detailed recipes — your choice" },
+    { value: "📱 Works right from your phone, tablet, or desktop" },
+    { value: "📝 Saves your favorite meals and learns your taste" },
+    { value: "🔁 Recommends ingredient swaps and healthier options" },
+    { value: "🌍 Helps reduce food waste by using what you already have" },
+    { value: "📈 Tracks your food calories and nutrients" },
   ];
 
   useEffect(() => {
@@ -52,56 +51,37 @@ const About = () => {
   }, []);
 
   return (
-    <div id="about" className="w-full flex flex-col items-center justify-center pt-20 pb-20 md:pb-52 font-poppins bg-bgblue relative">
-      <div className="w-full px-5 sm:px-16 md:px-20 lg:px-24 flex flex-col">
-        <h2 className="uppercase text-lightblue tracking-widest flex items-center gap-5">
-          About us{" "}
-          <span className="flex">
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-          </span>
-        </h2>
-        <h1 className="uppercase bg-[linear-gradient(45deg,#FFD700,#FFB700,#FF8C00)] text-transparent bg-clip-text text-[25px] sm:text-[30px] md:text-[35px] lg:text-[40px] font-extrabold">
-          Learn About the Best Agency!
-        </h1>
+    <div id="about" className="w-full flex flex-col items-center justify-center pt-20 pb-20 md:pb-52 font-poppins bg-[var(--color-darkblue-black)] text-[var(--color-lightyellow)] relative">
+      <div className="max-w-7xl mx-auto text-center w-full px-5 sm:px-16 md:px-20 lg:px-24 flex flex-col">
+        <h2 className="text-4xl font-bold mb-4">About Yummy AI</h2>
+        <p className="text-gray-200 text-lg mb-12">
+          What makes <span className="text-[var(--color-lightyellow)]">Yummy AI</span> your perfect kitchen sidekick?
+        </p>
       </div>
 
       <div ref={sectionRef} className={`grid lg:grid-cols-2 grid-rows-1 w-full px-8 sm:px-10 md:px-16 lg:px-24 mt-10 font-raleway transition-all duration-500`}>
-        <div className="flex flex-col text-white items-center lg:items-start">
-          <Image src="/img/Free Office Logo Mockup.png" alt="about" height={700} width={700} className="rounded-3xl w-full" />
-          <button className="mt-5 lg:mt-2" onClick={() => { setModalOpen(true) }}>
-            <div className="flex bg-white/15 rounded-full px-1 items-center py-1 w-[300px] gap-3">
-              <Image src="/img/done pic.jpg" alt="shaheer" height={50} width={50} className="rounded-full" />
-              <div className="flex flex-col">
-                <p className="font-bold">Hear from Shaheer</p>
-                <p className="text-sm">Founder of Elite Verse</p>
-              </div>
-            </div>
-          </button>
-        </div>
+        
         <div className="px-5 text-white pt-5 lg:pt-1">
-          <h1>Our elite innovation, premier design, and unwavering commitment to user experience distinguish us as the top choice.</h1>
+          <h1>Yummy AI is your smart kitchen sidekick built to make cooking easier, healthier, and way more fun. Whether you're a uni student living off scraps or a health-conscious foodie, Yummy AI helps you whip up tasty meals using what you already have — no stress, no waste.</h1>
+          <p className="mt-2">Here’s what Yummy AI can do for you:</p>
           <ul className="flex flex-col gap-2 mt-5">
             {about.map((opt, index) => (
               <span key={index} className="flex gap-2 items-center">
-                <FaCheckCircle color="#d78628" /> <li>{opt.value}</li>
+                 <li>{opt.value}</li>
               </span>
             ))}
           </ul>
+          <p className="mt-4">Just tell Yummy AI what ingredients you’ve got lying around — even if it’s super random — and it’ll generate fire recipes in seconds. No more crying over expired spinach or Googling “what to do with 1 egg and ketchup.”</p>
+          <p className="mt-2">From single dinners to full-week plans, Yummy AI creates meal schedules that actually fit your lifestyle. It considers your time, dietary goals, and taste buds to build a meal routine you’ll actually stick to — no boring repeats.</p>
+
+
+        </div>
+        <div className="flex flex-col text-white items-center lg:items-start">
+          <Image src="/img/YummyAI_aboutImg.jpg" alt="about" height={500} width={700} className="rounded-3xl w-full" />
         </div>
       </div>
 
-      <div className="absolute lg:bottom-[-140px] md:bottom-[-180px] hidden md:grid sm:grid-cols-2 lg:grid-cols-4 gap-5 w-[90%] mt-10 bg-mainblue rounded-[30px] text-[12px] sm:text-[14px] md:text-[16px] lg:text-[20px] text-white py-12 px-5">
-        {[{ icon: <VscSmiley />, text: "Happy Clients", end: 10 }, { icon: <GoProjectRoadmap />, text: "Projects", end: 20 }, { icon: <CiTimer />, text: "Experience", end: 3 }, { icon: <GrAchievement />, text: "Satisfaction Rate", end: 100 }].map((stat, index) => (
-          <div key={index} className="flex flex-col justify-center text-center items-center gap-1">
-            <div className="text-[30px] sm:text-[40px] md:text-[50px] lg:text-[60px]">{stat.icon}</div>
-            {counterInView && <CountUp start={0} end={stat.end} duration={2} delay={0} className="font-bold text-[15px] sm:text-[20px] md:text-[30px] lg:text-[60px]" />}
-            <p className="text-[13px]">{stat.text}</p>
-          </div>
-        ))}
-      </div>
+      
 
       {/* Modal */}
       {modalOpen && (

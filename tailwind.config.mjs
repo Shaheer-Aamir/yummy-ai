@@ -1,10 +1,11 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
+export default {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       animation: {
@@ -40,6 +41,10 @@ module.exports = {
         mainyellow: "var(--color-mainyellow)",
         lightyellow: "var(--color-lightyellow)",
         bgblue: "var(--color-bgblue)",
+        // New theme colors
+        'theme-dark': '#151515',
+        'theme-secondary': '#212121', 
+        'theme-accent': '#e7b231',
       },
       fontFamily: {
         orbitron: "var(--font-orbitron)",
@@ -59,5 +64,5 @@ module.exports = {
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [import("tailwindcss-animate")],
 };

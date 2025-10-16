@@ -19,45 +19,31 @@ import "react-vertical-timeline-component/style.min.css";
 const experiences = [
   {
     id: "1",
-    name: "Audit & Analyze",
+    name: "🥕Step 1: Input Ingredients",
     description:
-      "We start by auditing your business profiles, website, and online presence to identify gaps and opportunities.",
+      "Tell Yummy AI what’s in your fridge — whether it’s eggs, spinach, or just instant noodles. No ingredient is too random.",
     logo: <RiNumber1 />,
   },
   {
     id: "2",
-    name: "Strategy Development",
+    name: "🍳Step 2: Get Recipes Instantly",
     description:
-      "A personalized strategy is created to align your goals with proven digital marketing and web design tactics.",
+      "Our smart kitchen assistant cooks up recipes tailored to your ingredients, preferences, and diet — all in seconds.",
     logo: <RiNumber2 />,
   },
   {
     id: "3",
-    name: "Design & Development",
+    name: "📋Step 3: Follow Easy Steps",
     description:
-      "We craft visually appealing, user-friendly and high-converting websites tailored to your brand identity and audience needs.",
+      "Get step-by-step cooking instructions with timers, portion control, and substitutions. No chef skills required.",
     logo: <RiNumber3 />,
   },
   {
     id: "4",
-    name: "SEO Optimization",
+    name: "🤤Step 4: Enjoy & Save Your Faves",
     description:
-      "We optimize your website for search engines, ensuring better visibility and higher rankings.",
+      "Cook, taste, and save your favorite dishes. Yummy AI learns what you like for even smarter suggestions next time.",
     logo: <RiNumber4 />,
-  },
-  {
-    id: "5",
-    name: "Marketing & Branding",
-    description:
-      "Boost your online presence with effective social media marketing, paid campaigns, and a standout brand identity.",
-    logo: <RiNumber5 />,
-  },
-  {
-    id: "6",
-    name: "Launch & Growth Monitoring",
-    description:
-      "After launching, we track your progress, provide insights, and refine strategies to ensure continuous growth.",
-    logo: <RiNumber6 />,
   },
 ];
 
@@ -65,14 +51,14 @@ const BlueprintCard = ({ experience }) => {
   return (
     <VerticalTimelineElement
       contentStyle={{
-        background: "#10192a",
+        background: "#151515",
         color: "#fff",
       }}
       contentArrowStyle={{
         borderRight: "7px solid #d78628",
       }}
       iconStyle={{
-        background: "#080e19",
+        background: "#151515",
         color: "white",
       }}
       icon={experience.logo}
@@ -90,20 +76,12 @@ const BlueprintCard = ({ experience }) => {
 const Blueprint = () => {
   return (
     <>
-      <div className="w-full flex flex-col items-center justify-center py-20 font-poppins">
-        <div className="w-full px-5 sm:px-16 md:px-20 lg:px-24 flex flex-col">
-          <h2 className="uppercase text-lightblue tracking-widest flex items-center gap-5">
-            Step-by-Step Strategy for Taking Your Business to the Next Level{" "}
-            <span className="flex">
-              <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-              <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-              <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-              <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            </span>
-          </h2>
-          <h1 className="uppercase bg-[linear-gradient(45deg,#FFD700,#FFB700,#FF8C00)] text-transparent bg-clip-text text-[25px] sm:text-[30px] md:text-[35px] lg:text-[40px] font-extrabold">
-            The Elite Blueprint to Online Success
-          </h1>
+      <div className="w-full flex flex-col items-center justify-center py-20 font-poppins text-[var(--color-lightyellow)] py-20 px-6 mt-0">
+        <div className="w-full px-5 sm:px-16 md:px-20 lg:px-24 flex flex-col text-center">
+          <h2 className="text-4xl font-bold mb-4">How It Works</h2>
+          <p className="text-gray-200 text-lg mb-12">
+            Learn How <span className="text-[var(--color-lightyellow)]">Yummy AI</span> works in many different ways?
+          </p>
         </div>
 
         <div className="mt-10 w-full px-5 sm:px-16 md:px-20 lg:px-24 ">

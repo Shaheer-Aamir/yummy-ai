@@ -15,20 +15,12 @@ const Services = () => {
   return (
     <div
       id="services"
-      className="w-full flex flex-col items-center py-20 font-poppins"
+      className="w-full flex flex-col items-center py-20 font-poppins bg-[--color-darkblue-black]"
     >
       <div className="w-full px-5 sm:px-16 md:px-20 lg:px-24 flex flex-col">
-        <h2 className="uppercase text-lightblue tracking-widest flex items-center gap-5">
-          What we offer{" "}
-          <span className="flex">
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-            <TfiLayoutLineSolid className="text-[#fbb02e]" size={30} />
-          </span>
-        </h2>
-        <h1 className="uppercase bg-[linear-gradient(45deg,#FFD700,#FFB700,#FF8C00)] text-transparent bg-clip-text text-[25px] sm:text-[30px] md:text-[35px] lg:text-[40px] font-extrabold">
-          Services we can help you with!
+        
+        <h1 className="capitalize bg-[linear-gradient(45deg,#FFD700,#FFB700,#FF8C00)] text-transparent bg-clip-text text-[25px] sm:text-[30px] md:text-[35px] lg:text-[40px] font-extrabold">
+          Core Features
         </h1>
       </div>
 

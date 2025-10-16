@@ -8,21 +8,18 @@ import Portfolio from "@/components/Portfolio";
 import Pricing from "@/components/Pricing";
 import Services from "@/components/Services";
 import Testimonials from "@/components/testimonials";
-
+import Features from "@/components/Features";
 
 const page = () => {
   return (
     <div>
-      <Marquee />
-      <Services />
-      <About />
-      <Portfolio />
+      {/* <Marquee /> */}
+      <Features />
       <Blueprint />
+      <About />
+      
       <Marquee />
       <Difference />
-      <Testimonials />
-      <Pricing />
-      <Marquee />
       <CTA />
     </div>
   );

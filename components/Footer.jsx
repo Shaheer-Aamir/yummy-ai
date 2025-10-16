@@ -30,16 +30,15 @@ const Footer = () => {
         <div className="flex flex-col justify-center items-center gap-5 mt-5">
           <div className="relative w-[150px]">
             <Image
-              src="/img/EV-WebsiteLogo-removebg-preview.png"
-              alt="Elite Verse Agency Header Logo"
-              width={200}
-              height={100}
+              src="/img/yummyAI-footerLogo.png"
+              alt="Yummy AI Logo"
+              width={220}
+              height={120}
               className="w-full h-auto"
             />
           </div>
           <p className="max-w-xl text-center">
-            Our elite innovation, premier design, and unwavering commitment to
-            user experience distinguish us as the top choice.
+            Yummy AI helps you plan meals, discover recipes, and track nutrition — all in one smart assistant. Save time, eat better.
           </p>
           <div className="flex gap-3 flex-wrap">
             {icons.map((Icon, index) => (
